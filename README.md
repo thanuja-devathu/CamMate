@@ -22,11 +22,11 @@ The application monitors **one active source at a time**. Analysis uses sampled 
 
 **Built with:** React 18, Vite 5, Python, FastAPI, OpenCV, Ultralytics YOLO, PostgreSQL, and Ollama.
 
-## Demo
+<!-- ## Demo
 
 [TO BE PROVIDED: dashboard demo recording or public video link]
 
-The recording should show login, a video source, rule creation, an alert, and chat with captured-frame evidence. No dashboard recording was supplied; the images in [docs/screenshots/](docs/screenshots/) show the dashboard pages.
+The recording should show login, a video source, rule creation, an alert, and chat with captured-frame evidence. No dashboard recording was supplied; the images in [docs/screenshots/](docs/screenshots/) show the dashboard pages. -->
 
 ## System Architecture
 
