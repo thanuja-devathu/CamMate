@@ -1,0 +1,6 @@
+ALTER TABLE analysis_status DROP CONSTRAINT analysis_status_status_check;
+ALTER TABLE analysis_status ADD CONSTRAINT analysis_status_status_check CHECK (status IN (
+    'COMPLETED_POSITIVE', 'COMPLETED_NEGATIVE', 'SKIPPED', 'MODEL_UNAVAILABLE',
+    'TIMEOUT', 'INVALID_RESPONSE', 'QUALITY_REJECTED', 'PARTIAL_COVERAGE', 'FAILED',
+    'INTERRUPTED'
+));

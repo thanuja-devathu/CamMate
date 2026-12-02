@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+config/cammate-test-zones.json
+data/
+logs/
+backend/.venv/
+.pytest_cache/
+__pycache__/
+node_modules/
+frontend/dist/
+/tools/
+models/**/*.onnx
+models/**/*.pth
+*.zip

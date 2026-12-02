@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="750" viewBox="0 0 1080 750" role="img" aria-labelledby="title description">
+  <title id="title">CamMate working-system architecture</title>
+  <desc id="description">OpenCV captures one video source. FastAPI serves the React dashboard and routes chat to Ollama. A PostgreSQL-backed queue supplies independent YOLO, optional face, and Ollama analysis workers. Capture-ordered joins evaluate rules and persist results, snapshots, and alerts. Alerts reach the dashboard and optional notification channels.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#475569"/>
+    </marker>
+    <style>
+      .box { fill: #fff; stroke: #94a3b8; stroke-width: 1.5; }
+      .primary { fill: #eff6ff; stroke: #2563eb; }
+      .line { fill: none; stroke: #475569; stroke-width: 1.8; marker-end: url(#arrow); }
+      .heading { font: 600 19px sans-serif; fill: #0f172a; }
+      .body { font: 16px sans-serif; fill: #334155; }
+      .label { font: 14px sans-serif; fill: #334155; }
+    </style>
+  </defs>
+  <rect width="1080" height="750" rx="18" fill="#f1f5f9"/>
+  <rect class="box" x="20" y="28" width="250" height="112" rx="12"/>
+  <text class="heading" x="40" y="58">One active source</text>
+  <text class="body" x="40" y="86">RTSP / HTTP / webcam</text>
+  <text class="body" x="40" y="111">or uploaded video</text>
+  <rect class="box primary" x="360" y="28" width="300" height="112" rx="12"/>
+  <text class="heading" x="380" y="58">FastAPI + OpenCV</text>
+  <text class="body" x="380" y="86">Capture, APIs, chat routing</text>
+  <text class="body" x="380" y="111">and source control</text>
+  <rect class="box primary" x="800" y="28" width="260" height="112" rx="12"/>
+  <text class="heading" x="820" y="58">React dashboard</text>
+  <text class="body" x="820" y="86">Home / Rules / Alerts</text>
+  <text class="body" x="820" y="111">Feed and evidence chat</text>
+  <path class="line" d="M270 84 H360"/>
+  <path class="line" d="M660 66 H800"/>
+  <text class="label" x="675" y="48">Video / updates</text>
+  <path class="line" d="M800 112 H660"/>
+  <text class="label" x="677" y="136">User requests</text>
+  <rect class="box primary" x="360" y="210" width="300" height="88" rx="12"/>
+  <text class="heading" x="380" y="241">Durable frame queue</text>
+  <text class="body" x="380" y="269">JPEG + capture metadata</text>
+  <path class="line" d="M510 140 V210"/>
+  <text class="label" x="524" y="180">Sampled frames</text>
+  <rect class="box" x="20" y="365" width="270" height="100" rx="12"/>
+  <text class="heading" x="40" y="396">YOLO worker</text>
+  <text class="body" x="40" y="424">Boxes and object counts</text>
+  <text class="body" x="40" y="448">Shared live/sample inference</text>
+  <rect class="box" x="375" y="365" width="270" height="100" rx="12"/>
+  <text class="heading" x="395" y="396">Face worker</text>
+  <text class="body" x="395" y="424">YuNet + SFace</text>
+  <text class="body" x="395" y="448">Reference checks if enabled</text>
+  <rect class="box" x="730" y="365" width="330" height="100" rx="12"/>
+  <text class="heading" x="750" y="396">Vision workers + Ollama</text>
+  <text class="body" x="750" y="424">Up to five vision workers</text>
+  <text class="body" x="750" y="448">Scene, visual rules, and chat</text>
+  <path class="line" d="M430 298 V330 H155 V365"/>
+  <path class="line" d="M510 298 V365"/>
+  <path class="line" d="M590 298 V330 H895 V365"/>
+  <path class="line" d="M660 165 H1045 V365"/>
+  <text class="label" x="711" y="187">Chat selects separate image evidence</text>
+  <path class="line" d="M615 140 V165 H660"/>
+  <rect class="box primary" x="360" y="530" width="300" height="84" rx="12"/>
+  <text class="heading" x="380" y="561">Capture-ordered join</text>
+  <text class="body" x="380" y="590">Rule checks and cooldowns</text>
+  <path class="line" d="M155 465 V500 H430 V530"/>
+  <path class="line" d="M510 465 V530"/>
+  <path class="line" d="M895 465 V500 H590 V530"/>
+  <rect class="box" x="20" y="657" width="310" height="72" rx="12"/>
+  <text class="heading" x="40" y="687">PostgreSQL + local files</text>
+  <text class="body" x="40" y="713">Jobs, rules, alerts, snapshots</text>
+  <rect class="box" x="730" y="657" width="330" height="72" rx="12"/>
+  <text class="heading" x="750" y="687">Alert delivery</text>
+  <text class="body" x="750" y="713">Dashboard / Telegram / ntfy</text>
+  <path class="line" d="M430 614 V637 H175 V657"/>
+  <path class="line" d="M590 614 V637 H895 V657"/>
+  <text class="label" x="30" y="567">Queue also persists in PostgreSQL.</text>
+  <text class="label" x="30" y="591">Live count checks can alert</text>
+  <text class="label" x="30" y="613">without waiting for a VLM join.</text>
+  <text class="label" x="739" y="557">WebSocket alerts return to UI.</text>
+  <text class="label" x="739" y="581">Telegram / ntfy are optional.</text>
+  <text class="label" x="739" y="605">Background text context uses</text>
+  <text class="label" x="739" y="629">Ollama and completed analyses.</text>
+</svg>

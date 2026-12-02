@@ -1,0 +1,3 @@
+# Optional V2 SCRFD + Buffalo_L inference dependencies; V1 YuNet/SFace uses requirements.txt.
+insightface==0.7.3
+onnxruntime>=1.19,<2
