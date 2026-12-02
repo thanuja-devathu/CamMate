@@ -60,8 +60,8 @@ FastAPI coordinates source capture, analysis, persistence, and browser communica
 1. **Obtain the project.** Replace the repository placeholders with the actual location, or enter an existing checkout.
 
    ```bash
-   git clone <REPOSITORY_URL>
-   cd <REPOSITORY_DIRECTORY>
+   git clone https://github.com/thanuja-devathu/CamMate.git
+   cd https://github.com/thanuja-devathu/CamMate.git
    ```
 
 2. **Edit the one configuration file.** `bash start.sh setup-user` creates `.env` from the template (owner-only, with a generated JWT secret). Or copy it yourself:
